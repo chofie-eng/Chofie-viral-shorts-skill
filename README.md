@@ -6,6 +6,7 @@ Turns a long video (YouTube link or local file) into as many vertical shorts as 
 - a posting package per short: hooks, titles, description, hashtags and a pinned comment
 
 It combines:
+- **OpusClip connector** (optional, needs an OpusClip Pro/Max/Enterprise plan): clips public video links in OpusClip's cloud, then Claude re-scores and fixes its picks, previews them and exports HD files. Without it, the local engine below is used.
 - **[Claude-Video-Clipper](https://github.com/Plextrang/Claude-Video-Clipper)** (MIT) as the engine: transcription, face-tracked 9:16 cut, edit
 - its moment-picking guide (hook → story → payoff)
 - an editorial standard: weighted scoring, a source-integrity gate, quality checks, packaging
