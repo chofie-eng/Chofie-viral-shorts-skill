@@ -9,6 +9,7 @@ It combines:
 - **OpusClip connector** (optional, needs an OpusClip Pro/Max/Enterprise plan): clips public video links in OpusClip's cloud, then Claude re-scores and fixes its picks, previews them and exports HD files. Without it, the local engine below is used.
 - **[Claude-Video-Clipper](https://github.com/Plextrang/Claude-Video-Clipper)** (MIT) as the engine: transcription, face-tracked 9:16 cut, edit
 - its moment-picking guide (hook → story → payoff)
+- virality signals, long-video windows and dedupe, adapted from [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) (MIT)
 - an editorial standard: weighted scoring, a source-integrity gate, quality checks, packaging
 
 ## Install (Mac / Linux / WSL)
